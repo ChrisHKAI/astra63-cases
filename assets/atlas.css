@@ -225,8 +225,8 @@ h1 em {font:400 .653em/1 "Atlas Serif","Noto Serif TC","Noto Serif CJK TC",serif
 .row-meta {margin-top:8px}
 .row-meta span::before {content:"·";padding:0 10px}
 .row-open .views {justify-self:end;font-size:16px}
-.entry a {width:38px;height:38px;display:grid;place-items:center;color:var(--muted)}
-.entry a:hover {color:var(--gold)}
+.entry > a:not(.row-open) {width:38px;height:38px;display:grid;place-items:center;color:var(--muted)}
+.entry > a:not(.row-open):hover {color:var(--gold)}
 .entry,.case-card {transition:opacity 240ms ease-out,transform 240ms ease-out,background-color 240ms}
 .enter:not(:focus-within) {opacity:0;transform:translateY(12px)}
 footer {border-top:1px solid var(--divider);padding-block:36px;gap:14px;font:12px var(--mono);color:var(--muted);letter-spacing:.09em}
@@ -291,7 +291,7 @@ dialog::backdrop {background:#020308b8;backdrop-filter:blur(6px)}
   .row-copy {grid-column:1 / -1;grid-row:2}
   .row-open .views {grid-column:3;grid-row:1}
   .entry {align-items:start}
-  .entry a {margin-top:21px}
+  .entry > a:not(.row-open) {margin-top:21px}
   .frame-body {padding-inline:13px;font-size:15px}
   .frame-body .views {font-size:13px}
   .status {font-size:14px;gap:16px}
@@ -371,7 +371,7 @@ dialog::backdrop {background:#020308b8;backdrop-filter:blur(6px)}
   .row-open .views {grid-row:3;grid-column:2;font-size:13px}
   .row-copy {font-size:15px}
   .entry {position:relative;padding:0}
-  .entry a {position:absolute;top:12px;right:0;margin-top:0}
+  .entry > a:not(.row-open) {position:absolute;top:12px;right:0;margin-top:0}
   .row-author {padding-right:40px}
   footer {font-size:10px;gap:8px}
   footer a {gap:6px;font-size:13px}
