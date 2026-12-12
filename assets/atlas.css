@@ -149,9 +149,9 @@ h1 em {font:400 .653em/1 "Atlas Serif","Noto Serif TC","Noto Serif CJK TC",serif
 #atlas {min-height:100svh}
 .bar {position:sticky;z-index:5;top:0;border-block:1px solid var(--divider);background:#0b0d12f5;backdrop-filter:blur(20px)}
 .controls {justify-content:space-between;gap:32px}
-.filters {gap:clamp(18px,2.45vw,40px);overflow-x:auto;scrollbar-width:none}
+/* category strip: many labels */.filters {gap:clamp(14px,1.8vw,28px);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .filters::-webkit-scrollbar {display:none}
-.filters button {height:72px;position:relative;color:#c4c9d2;white-space:nowrap;font-size:15px;letter-spacing:.05em;flex:none}
+.filters button {height:72px;position:relative;color:#c4c9d2;white-space:nowrap;font-size:clamp(12px,1.35vw,15px);letter-spacing:.04em;flex:none}
 .filters button:focus-visible {outline-offset:-2px}
 .filters button:hover,.filters button[aria-pressed=true] {color:var(--gold)}
 .filters button::after {content:"";position:absolute;bottom:0;left:0;width:100%;height:2px;background:currentColor;transform-origin:left;transform:scaleX(0);transition:transform .22s}

@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#07080C">
-  <meta name="description" content="Explore the Astra 6.3 gallery, model comparisons, hands-on tests and official posts by topic, views or date. Data curation is in progress.">
+  <meta name="description" content="Explore Astra 6.3 cases by work and use: games, video, music, 3D, UI, images, model comparisons, capability tests, limits and cost, leaderboards and official posts. Data curation is in progress.">
   <title>Astra 6.3 Case Atlas</title>
   <link rel="icon" type="image/svg+xml" href="assets/compass.svg">
   <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/art/orbits.webp" as="image">
   <link rel="stylesheet" href="assets/atlas.css">
   <noscript><style>.languages, .strip-loading, #state h3 {display:none}</style></noscript>
-  <script type="module" src="assets/atlas.js?v=covers1"></script>
+  <script type="module" src="assets/atlas.js?v=cats1"></script>
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -84,11 +84,18 @@
       <div class="wrap controls">
         <div class="filters" role="group" aria-label="Filter cases by category" data-label="filter">
           <button aria-pressed="true" data-filter="all">All</button>
-          <button aria-pressed="false" data-filter="gallery">Gallery</button>
-          <button aria-pressed="false" data-filter="compare">Comparisons</button>
-          <button aria-pressed="false" data-filter="test">Tests</button>
+          <button aria-pressed="false" data-filter="game">Games</button>
+          <button aria-pressed="false" data-filter="video">Video & animation</button>
+          <button aria-pressed="false" data-filter="music">Music & audio</button>
+          <button aria-pressed="false" data-filter="sim3d">3D, modeling & sim</button>
+          <button aria-pressed="false" data-filter="webui">Sites & UI</button>
+          <button aria-pressed="false" data-filter="image">Images, SVG & art</button>
+          <button aria-pressed="false" data-filter="compare">Model comparisons</button>
+          <button aria-pressed="false" data-filter="skilltest">Capability tests</button>
           <button aria-pressed="false" data-filter="cost">Limits, speed & cost</button>
+          <button aria-pressed="false" data-filter="bench">Leaderboards & benches</button>
           <button aria-pressed="false" data-filter="official">Official</button>
+          <button aria-pressed="false" data-filter="discussion">Notes & discussion</button>
         </div>
         <div class="tools">
           <div class="search">
@@ -151,7 +158,7 @@
     </div>
     <div class="info-block">
       <h3 data-text="classification">Categories and sorting</h3>
-      <p data-text="rules">Official posts have their own category. We use summaries to identify comparisons, tests and posts about limits, speed and cost. When the topic is unclear, projects stay in Gallery. Other discussions appear as Context under All.</p>
+      <p data-text="rules">Official posts form their own category. Every other case gets one primary label: model comparisons, leaderboards and limits/cost take priority over work type; showcases are filed as games, video and animation, music and audio, 3D/modeling/sim, sites and UI, or images/SVG/art; the rest go to capability tests or notes and discussion.</p>
       <p data-text="ordering">Top cases are the most viewed posts in the original gallery. The index sorts cards and list entries separately. Search covers handles and summaries.</p>
     </div>
     <div class="info-block">

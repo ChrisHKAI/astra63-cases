@@ -3,9 +3,9 @@ const locales = ['zh-Hant', 'zh-Hans', 'en']
 const messages = {
   title: ['Astra 6.3 案例 · Case Atlas', 'Astra 6.3 案例图谱', 'Astra 6.3 Case Atlas'],
   description: [
-    'Astra 6.3 案例圖譜。按主題、瀏覽次數或時間探索畫廊、模型對照、實測與官方帖文。資料狀態：整理中。',
-    'Astra 6.3 案例图谱。按主题、浏览次数或时间探索画廊、模型对比、实测与官方帖子。数据状态：整理中。',
-    'Explore the Astra 6.3 gallery, model comparisons, hands-on tests and official posts by topic, views or date. Data curation is in progress.'
+    'Astra 6.3 案例圖譜。按作品與用途瀏覽遊戲、影片、音樂、3D、介面、圖像、模型對比、能力測試、額度成本、榜單與官方帖。資料狀態：整理中。',
+    'Astra 6.3 案例图谱。按作品与用途浏览游戏、影片、音乐、3D、界面、图像、模型对比、能力测试、额度成本、榜单与官方帖。数据状态：整理中。',
+    'Explore Astra 6.3 cases by work and use: games, video, music, 3D, UI, images, model comparisons, capability tests, limits and cost, leaderboards and official posts. Data curation is in progress.'
   ],
   skip: ['跳至案例索引', '跳至案例索引', 'Skip to the case index'],
   home: ['Astra 6.3 案例圖譜首頁', 'Astra 6.3 案例图谱首页', 'Astra 6.3 Case Atlas home'],
@@ -32,12 +32,18 @@ const messages = {
   index: ['案例索引', '案例索引', 'Case index'],
   filter: ['篩選案例分類', '筛选案例分类', 'Filter cases by category'],
   all: ['全部', '全部', 'All'],
-  gallery: ['畫廊', '画廊', 'Gallery'],
-  compare: ['對照', '对照', 'Comparisons'],
-  test: ['實測', '实测', 'Tests'],
-  cost: ['額度速度成本', '额度速度成本', 'Limits, speed & cost'],
+  game: ['遊戲', '游戏', 'Games'],
+  video: ['影片與動畫', '影片与动画', 'Video & animation'],
+  music: ['音樂與聲音', '音乐与声音', 'Music & audio'],
+  sim3d: ['3D、建模與模擬', '3D、建模与模拟', '3D, modeling & sim'],
+  webui: ['網站與介面', '网站与界面', 'Sites & UI'],
+  image: ['圖像、SVG 與插畫', '图像、SVG 与插画', 'Images, SVG & art'],
+  compare: ['模型對比', '模型对比', 'Model comparisons'],
+  skilltest: ['能力測試', '能力测试', 'Capability tests'],
+  cost: ['額度、速度與成本', '额度、速度与成本', 'Limits, speed & cost'],
+  bench: ['榜單與基準', '榜单与基准', 'Leaderboards & benches'],
   official: ['官方', '官方', 'Official'],
-  context: ['脈絡', '脉络', 'Context'],
+  discussion: ['使用心得與其他討論', '使用心得与其他讨论', 'Notes & discussion'],
   search: ['搜尋帳號或摘要', '搜索账号或摘要', 'Handle or summary'],
   clear: ['清除搜尋', '清除搜索', 'Clear search'],
   sort: ['排序方式', '排序方式', 'Sort by'],
@@ -97,9 +103,9 @@ const messages = {
   ],
   classification: ['分類與排序', '分类与排序', 'Categories and sorting'],
   rules: [
-    '官方帖文獨立分類。其餘案例按摘要辨識模型對照、實測及額度速度成本。線索不足的作品保留在「畫廊」，其他討論標為「脈絡」，只在「全部」中顯示。',
-    '官方帖子单独分类。其余案例按摘要识别模型对照、实测及额度速度成本。线索不足的作品保留在「画廊」，其他讨论标为「脉络」，只在「全部」中显示。',
-    'Official posts have their own category. We use summaries to identify comparisons, tests and posts about limits, speed and cost. When the topic is unclear, projects stay in Gallery. Other discussions appear as Context under All.'
+    '官方帖獨立成類。其餘每則只歸一個主分類：模型對比、榜單與基準、額度、速度與成本優先於作品類型；作品再按遊戲、影片與動畫、音樂與聲音、3D／建模／模擬、網站與介面、圖像／SVG／插畫區分；其餘歸能力測試或使用心得與其他討論。',
+    '官方帖独立成类。其余每则只归一个主分类：模型对比、榜单与基准、额度、速度与成本优先于作品类型；作品再按游戏、影片与动画、音乐与声音、3D／建模／模拟、网站与界面、图像／SVG／插画区分；其余归能力测试或使用心得与其他讨论。',
+    'Official posts form their own category. Every other case gets one primary label: model comparisons, leaderboards and limits/cost take priority over work type; showcases are filed as games, video and animation, music and audio, 3D/modeling/sim, sites and UI, or images/SVG/art; the rest go to capability tests or notes and discussion.'
   ],
   ordering: [
     '熱門案例按原畫廊帖文的瀏覽次數選出。案例索引中的圖卡和帖文列表各自排序。搜尋範圍包括帳號及摘要。',
@@ -121,7 +127,11 @@ export function t(key, values = {}) {
 }
 
 // The snapshot's categories are stable, independent of the language of the buttons.
-export const categories = {gallery:'畫廊', compare:'對照', test:'實測', cost:'額度速度成本', official:'官方', context:'脈絡'}
+export const categories = {
+  game:'遊戲', video:'影片與動畫', music:'音樂與聲音', sim3d:'3D、建模與模擬',
+  webui:'網站與介面', image:'圖像、SVG 與插畫', compare:'模型對比', skilltest:'能力測試',
+  cost:'額度、速度與成本', bench:'榜單與基準', official:'官方', discussion:'使用心得與其他討論'
+}
 const categoryKeys = Object.fromEntries(Object.entries(categories).map(([key, value]) => [value, key]))
 export const category = p => t(categoryKeys[p.ui_category])
 
