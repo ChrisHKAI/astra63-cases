@@ -298,7 +298,23 @@ document.addEventListener('keydown', e => {
     find()
   }
 })
+function goHome(e) {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+  e.preventDefault()
+  query.value = ''
+  active = 'all'
+  sort.value = 'views'
+  const params = new URLSearchParams()
+  if (new URLSearchParams(location.search).has('lang')) params.set('lang', lang)
+  history.replaceState(null, '', location.pathname + (params.size ? '?' + params : ''))
+  lastSearch = location.search
+  if (meta) renderIndex()
+  const row = $('.filters')
+  if (row) row.scrollLeft = 0
+  window.scrollTo({top: 0, behavior: 'instant'})
+}
 function listen() {
+  $('.wordmark').addEventListener('click', goHome)
   filters.forEach(button => {
     button.onclick = () => { active = button.dataset.filter; update() }
   })
