@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07080C">
+  <meta name="description" content="Explore the Astra 6.3 gallery, model comparisons, hands-on tests and official posts by topic, views or date. Data curation is in progress.">
+  <title>Astra 6.3 Case Atlas</title>
+  <link rel="icon" type="image/svg+xml" href="assets/compass.svg">
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/art/orbits.webp" as="image">
+  <link rel="stylesheet" href="assets/atlas.css">
+  <noscript><style>.languages, .strip-loading, #state h3 {display:none}</style></noscript>
+  <script type="module" src="assets/atlas.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8.5 5.5v13m7-13v13"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="m6.5 4.3 12.3 7.7-12.3 7.7z"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M3 6h12M3 11h9M3 16h5M18 10v11m-4-4 4 4 4-4"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1.5 12S5 4.8 12 4.8 22.5 12 22.5 12 19 19.2 12 19.2 1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 4.5v14c4-.5 7-.5 10 1.5 3-2 6-2 10-1.5v-14C18 4 15 4 12 6v14"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0C13.45 10 14 10.55 24 12 14 13.45 13.45 14 12 24 10.55 14 10 13.45 0 12 10 10.55 10.55 10 12 0"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6.6 4v16M17.4 4v16M2 9.5h4.6M2 14.5h4.6m10.8 0H22m-4.6-5H22M7 12h10"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  </svg>
+  <a class="skip" href="#atlas" data-text="skip">Skip to the case index</a>
+  <header class="hero" id="top">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="masthead wrap">
+      <a class="wordmark" href="#top" aria-label="Astra 6.3 Case Atlas home" data-label="home">
+        <img src="assets/compass.svg" width="40" height="40" alt="">
+        <span>ASTRA 6.3</span><b>/</b><span>CASE ATLAS</span>
+      </a>
+      <div class="languages" role="group" aria-label="Language" data-label="language">
+        <button lang="zh-Hans" aria-pressed="false">简体</button>
+        <button lang="zh-Hant" aria-pressed="false">繁體</button>
+        <button lang="en" aria-pressed="true">English</button>
+      </div>
+      <nav aria-label="Site navigation" data-label="nav">
+        <button id="about" aria-label="About the atlas" data-label="about" aria-haspopup="dialog"><svg class="icon"><use href="#i-book"/></svg><span data-text="about">About the atlas</span></button>
+        <button id="find" aria-keyshortcuts="/" aria-label="Search cases" data-label="find"><svg class="icon"><use href="#i-search"/></svg><span data-text="find">Search cases</span><kbd>/</kbd></button>
+      </nav>
+    </div>
+
+    <div class="intro wrap">
+      <div class="dateline"><span class="ornament"><svg class="icon"><use href="#i-spark"/></svg></span><time id="snapshot"></time></div>
+      <h1>Astra <span>6.3</span> <em data-text="cases">Cases</em></h1>
+      <p class="status"><span><span data-text="dataStatus">Status</span><strong data-text="status">In progress</strong></span><span id="count" hidden><span data-text="snapshot">Snapshot</span> <strong></strong> <span data-text="unit">posts</span></span></p>
+    </div>
+
+    <section class="highlights" aria-labelledby="featured" aria-roledescription="carousel">
+      <div class="strip-head wrap">
+        <svg class="icon" aria-hidden="true"><use href="#i-film"/></svg>
+        <h2 id="featured" data-text="popular">Top cases</h2>
+        <span class="top-eight mono" id="top-n"></span>
+        <span class="fine-rule"></span>
+        <div class="strip-buttons">
+          <button class="round" id="prev" aria-label="Previous top case" data-label="prev" disabled><svg class="icon reverse"><use href="#i-arrow"/></svg></button>
+          <button class="round" id="motion" aria-label="Pause automatic scrolling" disabled><svg class="icon"><use href="#i-pause"/></svg></button>
+          <button class="round" id="next" aria-label="Next top case" data-label="next" disabled><svg class="icon"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+      <div class="strip" id="strip">
+        <div class="track" id="track"><p class="strip-loading" data-text="loadingGallery">Loading gallery…</p></div>
+      </div>
+      <div class="hero-foot wrap">
+        <div class="meter"><span id="position" class="mono"></span><div class="ticks"></div><span id="out-of" class="mono"></span></div>
+        <span class="illustration-note" data-text="covers">Covers are illustrations</span>
+        <a href="#atlas" class="cue"><span data-text="browse">All cases</span><span></span></a>
+      </div>
+    </section>
+  </header>
+
+  <main id="atlas" tabindex="-1">
+    <h2 class="sr-only" data-text="index">Case index</h2>
+    <div class="bar">
+      <div class="wrap controls">
+        <div class="filters" role="group" aria-label="Filter cases by category" data-label="filter">
+          <button aria-pressed="true" data-filter="all">All</button>
+          <button aria-pressed="false" data-filter="gallery">Gallery</button>
+          <button aria-pressed="false" data-filter="compare">Comparisons</button>
+          <button aria-pressed="false" data-filter="test">Tests</button>
+          <button aria-pressed="false" data-filter="cost">Limits, speed & cost</button>
+          <button aria-pressed="false" data-filter="official">Official</button>
+        </div>
+        <div class="tools">
+          <div class="search">
+            <svg class="icon"><use href="#i-search"/></svg>
+            <input type="search" id="query" aria-label="Handle or summary" data-label="search" placeholder="Handle or summary" autocomplete="off" spellcheck="false">
+            <button id="clear" aria-label="Clear search" data-label="clear" hidden><svg class="icon"><use href="#i-close"/></svg></button>
+          </div>
+          <label class="sorting">
+            <svg class="icon"><use href="#i-sort"/></svg>
+            <select id="sort" aria-label="Sort by" data-label="sort"><option value="views" data-text="mostViewed">Most views</option><option value="time" data-text="latest">Newest</option></select>
+            <svg class="icon down"><use href="#i-next"/></svg>
+          </label>
+        </div>
+      </div>
+    </div>
+    <div class="wrap results">
+      <div class="result-head" hidden>
+        <p id="result-count" role="status"></p>
+        <a id="to-list" href="#records"><svg class="icon"><use href="#i-list"/></svg><span data-text="jump">Go to posts</span><svg class="icon down"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div id="state" class="state" role="status">
+        <img src="assets/compass.svg" width="52" height="52" alt="">
+        <h3 data-text="loading">Loading snapshot…</h3>
+        <p></p>
+        <button class="outlined" hidden></button>
+        <noscript>
+          <p lang="zh-Hant">請啟用 JavaScript 以檢視及篩選案例。</p>
+          <p lang="zh-Hans">请启用 JavaScript 以查看和筛选案例。</p>
+          <p lang="en">Enable JavaScript to view and filter cases.</p>
+        </noscript>
+      </div>
+      <section id="gallery" aria-label="Case gallery" data-label="caseGallery" hidden>
+        <div class="masonry"></div>
+        <button class="outlined more"><span data-text="moreCases">Load more cases</span><svg class="icon down"><use href="#i-next"/></svg></button>
+      </section>
+      <section id="records" tabindex="-1" aria-labelledby="row-title" hidden>
+        <div class="rule-title"><svg class="icon"><use href="#i-list"/></svg><h3 id="row-title" data-text="posts">Posts</h3><span class="mono"></span><span class="fine-rule"></span></div>
+        <div class="rows"></div>
+        <button class="outlined more"><span data-text="morePosts">Load more posts</span><svg class="icon down"><use href="#i-next"/></svg></button>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <img src="assets/compass.svg" alt="" width="26" height="26">
+    <span>ASTRA 6.3 &nbsp; / &nbsp; <span data-text="atlas">CASE ATLAS</span></span>
+    <a href="#top"><span data-text="top">Back to top</span><svg class="icon up"><use href="#i-arrow"/></svg></a>
+  </footer>
+
+  <dialog id="panel" aria-labelledby="panel-title">
+    <div class="panel-bar"><span><svg class="icon"><use href="#i-spark"/></svg> <span data-text="atlas">CASE ATLAS</span></span><button autofocus class="round" aria-label="Close panel" data-label="close"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <div class="panel-body"></div>
+  </dialog>
+  <template id="about-content">
+    <h2 id="panel-title" data-text="about">About the atlas</h2>
+    <p data-text="intro">This atlas collects projects, discussions and official posts about Astra 6.3 on X. Open a case to see its summary, engagement metrics and a link to the original post.</p>
+    <div class="info-block">
+      <h3 data-text="aboutStatus">Data curation in progress</h3>
+      <p id="about-snapshot"></p>
+      <p data-text="snapshotInfo">We are still removing duplicates. All times are in Hong Kong time. Figures come from the snapshot and may differ from live counts on X.</p>
+    </div>
+    <div class="info-block">
+      <h3 data-text="classification">Categories and sorting</h3>
+      <p data-text="rules">Official posts have their own category. We use summaries to identify comparisons, tests and posts about limits, speed and cost. When the topic is unclear, projects stay in Gallery. Other discussions appear as Context under All.</p>
+      <p data-text="ordering">Top cases are the most viewed posts in the original gallery. The index sorts cards and list entries separately. Search covers handles and summaries.</p>
+    </div>
+    <div class="info-block">
+      <h3 data-text="images">Images and prompts</h3>
+      <p data-text="coversInfo">The covers are illustrations and star charts. Visit the original posts for images, videos and any shared prompts. The pre-announcement label comes from the snapshot.</p>
+    </div>
+  </template>
+</body>
+</html>

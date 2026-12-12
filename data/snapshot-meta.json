@@ -1,0 +1,27 @@
+{
+  "snapshot_copied_at_hkt": "2026-12-12 14:55:47 香港時間",
+  "source_path": "/workspace/astra63/confirmed-submit/posts.json",
+  "source_mtime_hkt": "2026-12-12 14:24:37 香港時間",
+  "generated_at_hkt": "2026-12-12 14:24:37 香港時間",
+  "total": 1591,
+  "partitions": {
+    "official": 21,
+    "gallery": 746,
+    "context": 824
+  },
+  "counts_field": {
+    "before_this_pass": 1594,
+    "kept": 1591,
+    "by_partition": {
+      "official": 21,
+      "gallery": 746,
+      "context": 824
+    },
+    "excluded": 1400,
+    "removed_this_pass": 3,
+    "prelaunch_claim": 22
+  },
+  "sha256": "2113028281fdc8f73f9679e1b755d6dc7d372036208ae70c80fbae2f2ab7df00",
+  "status": "整理中",
+  "note": "Astra 6.3 首批已確認案例 1591 條，不是最終全集。網站勿將總數寫成最終定稿。"
+}
