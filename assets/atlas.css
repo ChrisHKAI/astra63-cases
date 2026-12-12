@@ -453,3 +453,53 @@ html:lang(en) .row-open {min-width:0}
   html:lang(en) .sorting .icon:first-child {display:none}
   html:lang(en) .sorting select {padding-left:0}
 }
+
+/* GitHub star button, immediately after the wordmark */
+.mast-left {display:flex;align-items:center;gap:18px;min-width:0}
+.gh-star {
+  display:inline-flex;align-items:center;gap:7px;
+  height:34px;padding:0 12px 0 10px;
+  border:1px solid #e4b15a66;border-radius:999px;
+  color:#f4f1ea;background:#e4b15a14;
+  font-size:13px;letter-spacing:.04em;line-height:1;
+  white-space:nowrap;text-decoration:none;
+}
+.gh-star:hover {color:var(--gold);border-color:var(--gold);background:#e4b15a24}
+.gh-mark {width:16px;height:16px;flex:none}
+.gh-star-icon {width:14px;height:14px;flex:none;color:var(--gold)}
+@media (max-width:850px) {
+  .mast-left {gap:12px}
+  .gh-star {height:32px;padding:0 10px 0 8px;font-size:12px}
+}
+@media (max-width:540px) {
+  .mast-left {grid-column:1;grid-row:1;justify-self:start;gap:8px}
+  .gh-star {height:30px;padding:0 9px;gap:5px}
+}
+@media (max-width:380px) {
+  .gh-star span {position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .gh-star {padding:0 8px}
+}
+
+@media (max-width:540px) {
+  .gh-star span {position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .gh-star {width:32px;height:32px;padding:0;justify-content:center;gap:0;flex:none}
+  .gh-star .gh-star-icon {display:none}
+  .gh-mark {width:16px;height:16px}
+  .mast-left {gap:8px}
+  .wordmark {flex:none}
+  .gh-star {margin-left:0}
+}
+
+@media (max-width:760px) {
+  .gh-star span,.gh-star .gh-star-icon {display:none}
+  .gh-star {width:34px;height:34px;padding:0;justify-content:center;gap:0;flex:none}
+  .gh-star .gh-mark {width:17px;height:17px}
+}
+
+@media (max-width:700px) {
+  .masthead {display:grid;grid-template-columns:1fr auto;grid-template-rows:var(--mast-h) 36px;height:auto}
+  .mast-left {grid-column:1;grid-row:1;justify-self:start}
+  .languages {grid-row:2;grid-column:1/-1;justify-self:start;margin:0 0 10px -6px;gap:8px}
+  .masthead .languages button {min-height:36px;text-shadow:0 1px 4px var(--bg)}
+  .masthead nav {grid-column:2;grid-row:1}
+}

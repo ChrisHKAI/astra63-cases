@@ -1,5 +1,5 @@
 import {setupStrip} from './strip.js'
-import {t, categories, category, localize, remember, resolveLanguage} from './i18n.js'
+import {t, categories, category, localize, remember, resolveLanguage} from './i18n.js?v=star1'
 import {chart} from './charts.js'
 
 const $ = selector => document.querySelector(selector)

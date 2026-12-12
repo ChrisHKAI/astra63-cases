@@ -13,6 +13,8 @@ const messages = {
   nav: ['網站導覽', '网站导航', 'Site navigation'],
   about: ['關於圖譜', '关于图谱', 'About the atlas'],
   find: ['搜尋案例', '搜索案例', 'Search cases'],
+  starRepo: ['在 GitHub 為這個倉庫加星', '在 GitHub 为这个仓库加星', 'Star this repository on GitHub'],
+  starShort: ['加星', '加星', 'Star'],
   atlas: ['案例圖譜', '案例图谱', 'CASE ATLAS'],
   cases: ['案例', '案例', 'Cases'],
   dataStatus: ['資料狀態：', '数据状态：', 'Status'],
