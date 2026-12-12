@@ -2,7 +2,7 @@ import {t} from './i18n.js'
 
 // Only the middle copy participates in keyboard navigation. The copies on
 // either side let a pointer drag past the first and last frame seamlessly.
-export function setupStrip(items, frame, open) {
+export function setupStrip(items, frame) {
   const strip = document.querySelector('#strip')
   const track = strip.querySelector('.track')
   const motion = document.querySelector('#motion')
@@ -155,9 +155,7 @@ export function setupStrip(items, frame, open) {
   window.addEventListener('pointerup', end)
   window.addEventListener('pointercancel', end)
   strip.addEventListener('click', e => {
-    if (dragged && e.detail > 0) return
-    const card = e.target.closest('.frame')
-    if (card) open(items[Number(card.dataset.index)])
+    if (dragged && e.detail > 0) e.preventDefault()
   })
   new ResizeObserver(measure).observe(strip)
   new IntersectionObserver(([entry]) => {

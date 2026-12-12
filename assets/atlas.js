@@ -34,19 +34,23 @@ function badges(p) {
     ${p.prelaunch_claim ? `<span class="tag early">${t('early')}</span>` : ''}</span>`
 }
 function art(p) {
-  return p.illustration
-    ? `<img class="media" src="${html(p.illustration)}" alt="" draggable="false" width="830" height="464">`
+  const src = p.cover || p.illustration
+  return src
+    ? `<img class="media" src="${html(src)}" alt="" draggable="false" loading="lazy" width="830" height="464">`
     : chart(p.id)
 }
-function detailsButton(className) {
-  const button = document.createElement('button')
-  button.className = className
-  button.setAttribute('aria-haspopup', 'dialog')
-  return button
+function detailsLink(className, p) {
+  const link = document.createElement('a')
+  link.className = className
+  link.href = url(p) || '#'
+  link.target = '_blank'
+  link.rel = 'noopener noreferrer'
+  link.draggable = false
+  return link
 }
 function frame(p, rank) {
-  const button = detailsButton('frame')
-  button.innerHTML = `<span class="art" data-caption="${t('illustration')}">${art(p)}<span class="rank">${rank}</span></span>
+  const button = detailsLink('frame', p)
+  button.innerHTML = `<span class="art"${p.cover ? '' : ` data-caption="${t('illustration')}"`}>${art(p)}<span class="rank">${rank}</span></span>
     <span class="frame-body">
       <span class="under">${author(p)}</span>${views(p)}
       <span class="frame-summary" dir="auto">${field(summary(p))}</span>
@@ -91,31 +95,29 @@ panel.addEventListener('click', e => {
 })
 
 function card(p, i) {
-  const button = detailsButton('case-card enter')
+  const button = detailsLink('case-card enter', p)
   const ratios = [1.4,1.38,1.07,1.62,1.19,1.5,1.23,1.56,1.2,1.55]
   button.style.setProperty('--ratio', ratios[i % ratios.length])
   button.innerHTML = `
-    <span class="art">${art(p)}${badges(p)}${p.illustration ? `<small>${t('illustration')}</small>` : ''}</span>
+    <span class="art">${art(p)}${badges(p)}${!p.cover && p.illustration ? `<small>${t('illustration')}</small>` : ''}</span>
     <span class="card-copy">
       <span class="card-meta"><span class="under">${author(p)}</span><span>${t(p.post_kind)}</span></span>
       <span class="excerpt" dir="auto">${field(summary(p))}</span>
       <span class="card-bottom">${views(p)}${icon('arrow')}</span>
     </span>`
-  button.onclick = () => openPost(p)
   return button
 }
 function row(p) {
   const article = document.createElement('article')
   article.className = 'entry enter'
   const time = p.time_hkt?.match(/^(\d{4}-\d\d-\d\d) (\d\d:\d\d:\d\d)/)
-  const button = detailsButton('row-open')
+  const button = detailsLink('row-open', p)
   button.innerHTML = `
     <span class="date mono">${time ? `${time[1]} <span>${time[2]} HKT</span>` : field(localTime(p.time_hkt))}</span>
     <span class="row-author"><span class="under">${author(p)}</span>${badges(p)}</span>
     <span class="row-copy"><span dir="auto">${field(summary(p))}</span>
       <span class="row-meta">${t(p.post_kind)}<span>${t('prompt')} ${t(p.public_prompt)}</span></span>
     </span>${views(p)}`
-  button.onclick = () => openPost(p)
   article.append(button)
   if (url(p)) {
     const link = document.createElement('a')
@@ -257,10 +259,7 @@ function restore() {
     lang = localize(params.get('lang'))
     refreshStrip?.()
   }
-  if (panel.open) {
-    if (currentPost) openPost(currentPost)
-    else $('#about').click()
-  }
+  if (panel.open) $('#about').click()
   if (loadFailed) {
     $('.strip-loading')?.replaceChildren(t('galleryError'))
     message(t('error'), t('tryLater'), t('reload'), () => location.reload())
@@ -341,7 +340,7 @@ async function start() {
     $('#count strong').textContent = count(posts.length)
     $('#count').hidden = false
     const popular = posts.filter(p => p.partition === 'gallery').sort(byViews).slice(0,8)
-    refreshStrip = setupStrip(popular, frame, openPost)
+    refreshStrip = setupStrip(popular, frame)
     renderIndex()
     if (panel.open) $('#about').click()
     listen()

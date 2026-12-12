@@ -27,7 +27,7 @@ const messages = {
   pause: ['暫停自動捲動', '暂停自动滚动', 'Pause auto-scroll'],
   resume: ['繼續自動捲動', '继续自动滚动', 'Resume auto-scroll'],
   go: ['移至第 {n} 則熱門案例', '转到第 {n} 个热门案例', 'Go to top case {n}'],
-  covers: ['封面為示意圖', '封面为示意图', 'Covers are illustrations'],
+  covers: ['封面為原帖圖片或影片預覽', '封面为原帖图片或视频预览', 'Covers are original post images or video previews'],
   browse: ['瀏覽全部案例', '浏览全部案例', 'All cases'],
   index: ['案例索引', '案例索引', 'Case index'],
   filter: ['篩選案例分類', '筛选案例分类', 'Filter cases by category'],
@@ -108,9 +108,9 @@ const messages = {
   ],
   images: ['圖像與提示詞', '图像与提示词', 'Images and prompts'],
   coversInfo: [
-    '本站的封面是示意插畫和星圖。實際圖片、影片和可用的提示詞請至原帖查看。「官宣前」標記沿用快照資料。',
-    '本站的封面是示意插画和星图。实际图片、视频和可用的提示词请到原帖查看。「官宣前」标记沿用快照数据。',
-    'The covers are illustrations and star charts. Visit the original posts for images, videos and any shared prompts. The pre-announcement label comes from the snapshot.'
+    '封面優先使用原帖的圖片或影片預覽。沒有媒體的帖仍用星圖。「官宣前」標記沿用快照資料。',
+    '封面优先使用原帖的图片或视频预览。没有媒体的帖仍用星图。「官宣前」标记沿用快照数据。',
+    'Covers use the original post image or video preview when one is available. Posts without media still use a star chart. The pre-announcement label comes from the snapshot.'
   ]
 }
 
