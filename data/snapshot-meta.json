@@ -1,27 +1,33 @@
 {
-  "snapshot_copied_at_hkt": "2026-12-12 14:55:47 香港時間",
-  "source_path": "/workspace/astra63/confirmed-submit/posts.json",
-  "source_mtime_hkt": "2026-12-12 14:24:37 香港時間",
-  "generated_at_hkt": "2026-12-12 14:24:37 香港時間",
-  "total": 1591,
+  "snapshot_copied_at_hkt": "2026-12-12 19:34:44 香港時間",
+  "source_path": "/workspace/astra63/confirmed-submit-3/posts.json",
+  "source_mtime_hkt": "2026-12-12 19:16:14 香港時間",
+  "generated_at_hkt": "2026-12-12 19:20:00 香港時間",
+  "total": 1938,
   "partitions": {
     "official": 21,
-    "gallery": 746,
-    "context": 824
+    "gallery": 952,
+    "context": 965
   },
   "counts_field": {
-    "before_this_pass": 1594,
-    "kept": 1591,
+    "before_this_pass": 1603,
+    "kept": 1938,
     "by_partition": {
       "official": 21,
-      "gallery": 746,
-      "context": 824
+      "gallery": 952,
+      "context": 965
     },
-    "excluded": 1400,
-    "removed_this_pass": 3,
+    "excluded": 1558,
+    "added_this_pass": 335,
+    "added_from_gb319": 304,
+    "added_from_article_rescue": 4,
+    "added_from_gap_search": 27,
+    "gb319_confirmed": 304,
+    "gb319_repartitioned": 3,
+    "gb319_excluded": 15,
     "prelaunch_claim": 22
   },
-  "sha256": "2113028281fdc8f73f9679e1b755d6dc7d372036208ae70c80fbae2f2ab7df00",
+  "sha256": "654c9b4456369b4548c49cd48307641d0c80b94e36c04cf1578df98c16647c77",
   "status": "整理中",
-  "note": "Astra 6.3 首批已確認案例 1591 條，不是最終全集。網站勿將總數寫成最終定稿。"
+  "note": "Astra 6.3 第三批已確認案例 1938 條，不是最終全集。網站勿將總數寫成最終定稿。下午搜尋非全量，19:05 之後的帖尚未收。"
 }
