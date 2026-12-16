@@ -1,23 +1,22 @@
 {
-  "snapshot_copied_at_hkt": "2026-12-14 19:02:39 香港時間",
-  "source_path": "/workspace/astra63/confirmed-submit-5/posts.json",
-  "source_mtime_hkt": "2026-12-14 18:36:06 香港時間",
-  "generated_at_hkt": "2026-12-14 18:45 香港時間",
-  "total": 5081,
+  "snapshot_copied_at_hkt": "2026-12-15 19:05:07 香港時間",
+  "source_path": "/workspace/astra63/confirmed-submit-6/posts.json",
+  "source_mtime_hkt": "2026-12-15 18:42:10 香港時間",
+  "generated_at_hkt": "2026-12-15 18:42 香港時間",
+  "total": 6890,
   "partitions": {
-    "official": 22,
-    "gallery": 3328,
-    "context": 1731
+    "official": 23,
+    "gallery": 4770,
+    "context": 2097
   },
   "counts_field": {
-    "kept": 5081,
-    "by_partition": {
-      "official": 22,
-      "gallery": 3328,
-      "context": 1731
-    }
+    "kept": 6890,
+    "official": 23,
+    "gallery": 4770,
+    "context": 2097,
+    "excluded": 7653
   },
-  "sha256": "57061aa824bf9bca3ba1081307a2ec9b40ebb5742cfd9add33836cc0f18e90dc",
+  "sha256": "5a0927a939414bfcb65107480dc061ab36869c275a7424ee2742f98cb2eae776",
   "status": "整理中",
-  "note": "Astra 6.3 第五批已確認案例 5081 條，不是最終全集。網站勿將總數寫成最終定稿。本輪為抽樣覆蓋，不是全量。"
+  "note": "Astra 6.3 第六批已確認案例 6890 條，不是最終全集。網站勿將總數寫成最終定稿。本輪為抽樣覆蓋，不是全量。"
 }
